@@ -1,5 +1,3 @@
-# Using File System Module
-
 * Beyond.ts core creates and passes it to handler.
 * It is readonly object.
 
