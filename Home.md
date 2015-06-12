@@ -1,4 +1,24 @@
-Welcome to the beyond.ts wiki!
+# How to run
+## build
+```
+gulp build
+```
+
+## run
+```
+gulp run
+```
+
+### run with already built files
+```
+gulp start
+```
+
+### test
+```
+gulp test
+```
+
 # Configuration
 In config/app.json
 ## plugin
