@@ -66,3 +66,16 @@ logger.error(messag[, ...])
 count += 1;
 logger.error('count = %d', count);
 ```
+
+## data
+```
+logger.data(tag, data, messag[, ...])
+```
+### Result
+* void
+
+### Example
+```javascript
+count += 1;
+logger.data('request', req, 'count = %d', count);
+```
