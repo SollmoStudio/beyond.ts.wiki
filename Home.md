@@ -37,6 +37,40 @@ In config/app.json
  * mongodb://localhost:27017/beyond
  * mongodb://monodb1:27017,monodb2:27017,monodb3:27017/beyond
 
+## logger
+#### Example
+```json
+  "logger": {
+    "level": {
+      "log": "stdout",
+      "info": null,
+      "warn": [ "stderr" ],
+      "debug": "stderr",
+      "error": [ "mongodb:errorLog", "stderr" ]
+    }, "tags": {
+      "beyond": "stdout"
+    }
+  }
+```
+
+### level
+* Configuration for message logger([[logger.log()|logger#log]], [[logger.info()|logger#info]], [[logger.warn()|logger#warn]], [[logger.debug()|logger#debug]] and [[logger.error()|logger#error]]
+* Object
+ * Key is one of ```'log'```, ```'info'```, ```'warn'```, ```'debug'``` and ````'error'```
+ * Value is one of ```'stdout'```, ```'stderr'```, ```'mongodb:{collection name}'``` or the array of the previous string
+* 'stdout' will print the message on stdout
+* 'stderr' will print the message on stderr
+* 'mongodb:{collection name}' will save the message on mongodb with current date.'
+
+### tags
+* Configuration for data logger([[logger.data()|logger#data]]
+* Object
+ * Key is tag
+ * Value is one of ```'stdout'```, ```'stderr'```, ```'mongodb:{collection name}'``` or the array of the previous string
+* 'stdout' will print the message on stdout
+* 'stderr' will print the message on stderr
+* 'mongodb:{collection name}' will save the message on mongodb with current date.'
+
 # API
 * [[db]]
  * [[db-Collection|db/collection]]
