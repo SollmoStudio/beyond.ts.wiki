@@ -46,3 +46,4 @@ In config/app.json
 * [[Response]]
 * [[Request]]
 * [[uuid]]
+* [[logger]]
