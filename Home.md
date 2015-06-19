@@ -63,13 +63,13 @@ In config/app.json
 * 'mongodb:{collection name}' will save the message on mongodb with current date.'
 
 ### tags
-* Configuration for data logger([[logger.data()|logger#data]]
+* Configuration for data logger([[logger.data()|logger#data]])
 * Object
  * Key is tag
  * Value is one of ```'stdout'```, ```'stderr'```, ```'mongodb:{collection name}'``` or the array of the previous string
 * 'stdout' will print the message on stdout
 * 'stderr' will print the message on stderr
-* 'mongodb:{collection name}' will save the message on mongodb with current date.'
+* 'mongodb:{collection name}' will save the message and data on mongodb with current date.'
 
 # API
 * [[db]]
