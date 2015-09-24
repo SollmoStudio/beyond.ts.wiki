@@ -71,6 +71,10 @@ In config/app.json
 * 'stderr' will print the message on stderr
 * 'mongodb:{collection name}' will save the message and data on mongodb with current date.'
 
+### fluentd
+
+* [Fluentd Configuration](Fluentd-Configuration)
+
 # API
 * [[db]]
  * [[db-Collection|db/collection]]
