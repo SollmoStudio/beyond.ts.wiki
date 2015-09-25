@@ -66,10 +66,11 @@ In config/app.json
 * Configuration for data logger([[logger.data()|logger#data]])
 * Object
  * Key is tag
- * Value is one of ```'stdout'```, ```'stderr'```, ```'mongodb:{collection name}'``` or the array of the previous string
-* 'stdout' will print the message on stdout
-* 'stderr' will print the message on stderr
-* 'mongodb:{collection name}' will save the message and data on mongodb with current date.'
+ * Value is one of ```'stdout'```, ```'stderr'```, ```'mongodb:{collection name}'```, ```'fluentd:{host}:{port}'``` or the array of the previous string
+* `stdout` will print the message on stdout
+* `stderr` will print the message on stderr
+* `mongodb:{collection name}` will save the message and data on mongodb with current date.'
+* `fluent:{host}:{port}` will send the logs and data on the configured fluentd server.
 
 ### fluentd
 
