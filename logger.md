@@ -4,7 +4,7 @@
 # Functions
 ## log
 ```
-logger.log(messag[, ...])
+logger.log(message[, ...])
 ```
 ### Result
 * void
@@ -17,7 +17,7 @@ logger.log('count = %d', count);
 
 ## info
 ```
-logger.info(messag[, ...])
+logger.info(message[, ...])
 ```
 ### Result
 * void
@@ -30,7 +30,7 @@ logger.info('count = %d', count);
 
 ## warn
 ```
-logger.warn(messag[, ...])
+logger.warn(message[, ...])
 ```
 ### Result
 * void
@@ -43,7 +43,7 @@ logger.warn('count = %d', count);
 
 ## debug
 ```
-logger.debug(messag[, ...])
+logger.debug(message[, ...])
 ```
 ### Result
 * void
@@ -56,7 +56,7 @@ logger.debug('count = %d', count);
 
 ## error
 ```
-logger.error(messag[, ...])
+logger.error(message[, ...])
 ```
 ### Result
 * void
@@ -69,7 +69,7 @@ logger.error('count = %d', count);
 
 ## data
 ```
-logger.data(tag, data, messag[, ...])
+logger.data(tag, data, message[, ...])
 ```
 ### Result
 * void
