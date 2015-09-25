@@ -45,7 +45,7 @@ In config/app.json
       "log": "stdout",
       "info": null,
       "warn": [ "stderr" ],
-      "debug": "stderr",
+      "debug": [ "fluentd:localhost:24224", "stderr" ],
       "error": [ "mongodb:errorLog", "stderr" ]
     }, "tags": {
       "beyond": "stdout"
@@ -57,10 +57,11 @@ In config/app.json
 * Configuration for message logger([[logger.log()|logger#log]], [[logger.info()|logger#info]], [[logger.warn()|logger#warn]], [[logger.debug()|logger#debug]] and [[logger.error()|logger#error]]
 * Object
  * Key is one of ```'log'```, ```'info'```, ```'warn'```, ```'debug'``` and ````'error'```
- * Value is one of ```'stdout'```, ```'stderr'```, ```'mongodb:{collection name}'``` or the array of the previous string
-* 'stdout' will print the message on stdout
-* 'stderr' will print the message on stderr
-* 'mongodb:{collection name}' will save the message on mongodb with current date.'
+ * Value is one of ```'stdout'```, ```'stderr'```, ```'mongodb:{collection name}'```, ```'fluentd:{host}:{port}'``` or the array of the previous string
+* `stdout` will print the message on stdout
+* `stderr` will print the message on stderr
+* `mongodb:{collection name}` will save the message and data on mongodb with current date.'
+* `fluent:{host}:{port}` will send the logs and data on the configured fluentd server.
 
 ### tags
 * Configuration for data logger([[logger.data()|logger#data]])
