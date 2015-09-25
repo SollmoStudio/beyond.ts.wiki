@@ -73,7 +73,7 @@ In config/app.json
 
 ### fluentd
 
-* [Fluentd Configuration](Fluentd-Configuration)
+* [Fluentd](Fluentd)
 
 # API
 * [[db]]
