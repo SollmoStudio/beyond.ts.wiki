@@ -61,7 +61,7 @@ In config/app.json
 * `stdout` will print the message on stdout
 * `stderr` will print the message on stderr
 * `mongodb:{collection name}` will save the message and data on mongodb with current date.'
-* `fluent:{host}:{port}` will send the logs and data on the configured fluentd server.
+* `fluentd:{host}:{port}` will send the logs and data on the configured fluentd server.
 
 ### tags
 * Configuration for data logger([[logger.data()|logger#data]])
@@ -71,7 +71,7 @@ In config/app.json
 * `stdout` will print the message on stdout
 * `stderr` will print the message on stderr
 * `mongodb:{collection name}` will save the message and data on mongodb with current date.'
-* `fluent:{host}:{port}` will send the logs and data on the configured fluentd server.
+* `fluentd:{host}:{port}` will send the logs and data on the configured fluentd server.
 
 ### fluentd
 
